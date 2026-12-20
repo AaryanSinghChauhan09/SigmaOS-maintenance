@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** No GitHub description is set; component scope remains unclassified.
+- **Description:** Consolidated into SigmaOS-cleaner (archived duplicate).
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-maintenance` · Version `0.1.0` · Kind `meta_concept` · Category `Documentation`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
