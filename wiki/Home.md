@@ -1,10 +1,10 @@
 # SigmaOS-maintenance
 
-No GitHub description is set; component scope remains unclassified
+Consolidated into SigmaOS-cleaner (archived duplicate)
 
 ## Overview
 
-`SigmaOS-maintenance` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-maintenance` — Consolidated into SigmaOS-cleaner (archived duplicate). It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 

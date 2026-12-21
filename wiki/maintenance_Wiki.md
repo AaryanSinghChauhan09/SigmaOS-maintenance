@@ -1,6 +1,6 @@
 # SigmaOS-maintenance Component Wiki
 
-No GitHub description is set; component scope remains unclassified
+Consolidated into SigmaOS-cleaner (archived duplicate)
 
 ## Component contract
 
