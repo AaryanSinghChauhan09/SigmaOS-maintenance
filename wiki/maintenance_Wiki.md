@@ -4,7 +4,7 @@ Consolidated into SigmaOS-cleaner (archived duplicate)
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-maintenance`
 - **Maturity:** Implemented
 - **Language:** rust
 
